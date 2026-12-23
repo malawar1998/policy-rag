@@ -1,0 +1,10 @@
+[
+ {"question":"When are travel receipts due?","expected":"TRAVEL-01","contains":"30 calendar days"},
+ {"question":"When does temporary privileged access expire?","expected":"ACCESS-02","contains":"24 hours"},
+ {"question":"When must suspected security incidents be reported?","expected":"INCIDENT-03","contains":"one hour"},
+ {"question":"How long are onboarding records retained?","expected":"RETENTION-04","contains":"seven years"},
+ {"question":"What is required for new vendor onboarding?","expected":"VENDOR-05","contains":"security questionnaire"},
+ {"question":"How many approvers for large wire transfers?","expected":"PAYMENT-06","contains":"two independent approvers"},
+ {"question":"What is the cafeteria menu?","expected":null},
+ {"question":"What is the orbital period of Neptune?","expected":null}
+]

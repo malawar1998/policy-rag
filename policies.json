@@ -1,0 +1,8 @@
+[
+ {"id":"TRAVEL-01","title":"Travel reimbursement","text":"Employees must submit travel receipts within 30 calendar days of returning. Expenses above $500 require manager approval before reimbursement."},
+ {"id":"ACCESS-02","title":"Access control","text":"Privileged access requires manager and security approval. Temporary privileged access expires after 24 hours. Shared administrator accounts are prohibited."},
+ {"id":"INCIDENT-03","title":"Security incident reporting","text":"Suspected security incidents must be reported to the security desk within one hour of discovery. Do not delete evidence. The security team owns investigation and notification decisions."},
+ {"id":"RETENTION-04","title":"Record retention","text":"Synthetic customer onboarding records are retained for seven years after account closure. Records under legal hold must not be deleted until counsel releases the hold."},
+ {"id":"VENDOR-05","title":"Vendor onboarding","text":"New vendors must complete a security questionnaire and obtain procurement approval before receiving system access. Vendors handling customer data require a privacy review."},
+ {"id":"PAYMENT-06","title":"Payment review","text":"Wire transfers above $10,000 require two independent approvers. Employees must verify changes to beneficiary details using a trusted callback number."}
+]
